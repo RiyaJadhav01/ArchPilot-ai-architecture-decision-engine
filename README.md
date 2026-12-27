@@ -455,9 +455,6 @@ Interactive API documentation:
 
 ### 3. Frontend Setup
 
-
-### 3. Frontend Setup
-
 Open a separate terminal from the project root:
 
 ```powershell
