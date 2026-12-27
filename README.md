@@ -81,47 +81,86 @@ Displays logical architecture components with meaningful labels and descriptions
 ## Application Screenshots
 
 ### 1. Homepage
-
 Users can describe application requirements or select an example scenario to begin an analysis.
+
+<details>
+<summary><b>View Screenshot</b></summary>
+<br>
 
 ![ArchPilot Homepage](docs/screenshots/homepage.png)
 
-### 2. Architecture Analysis Results
+</details>
 
+---
+
+### 2. Architecture Analysis Results
 Displays the recommended architecture, overall score, confidence, risk assessment, technical characteristics, and architecture visualization.
+
+<details>
+<summary><b>View Screenshots (3)</b></summary>
+<br>
 
 ![ArchPilot Analysis Results](docs/screenshots/analysis-results.png)
 
-![ArchPilot Analysis Results](docs/screenshots/analysis-results_01.png)
+![ArchPilot Analysis Results 2](docs/screenshots/analysis-results_01.png)
 
-![ArchPilot Analysis Results](docs/screenshots/analysis-results_02.png)
+![ArchPilot Analysis Results 3](docs/screenshots/analysis-results_02.png)
 
+</details>
+
+---
 
 ### 3. Architecture Comparison
-
 Compare architecture alternatives across their evaluation scores and technical characteristics.
+
+<details>
+<summary><b>View Screenshot</b></summary>
+<br>
 
 ![ArchPilot Architecture Comparison](docs/screenshots/architecture-comparison.png)
 
-### 4. What-If Analysis
+</details>
 
+---
+
+### 4. What-If Analysis
 Modify application requirements and explore how different system conditions affect architecture recommendations.
+
+<details>
+<summary><b>View Screenshots (2)</b></summary>
+<br>
 
 ![ArchPilot What-If Analysis](docs/screenshots/what-if-analysis.png)
 
-![ArchPilot What-If Analysis](docs/screenshots/what-if-analysis-results.png)
+![ArchPilot What-If Analysis Results](docs/screenshots/what-if-analysis-results.png)
+
+</details>
+
+---
 
 ### 5. Saved Analyses
-
 Review and manage previously generated architecture analyses.
+
+<details>
+<summary><b>View Screenshot</b></summary>
+<br>
 
 ![ArchPilot Saved Analyses](docs/screenshots/saved-analyses.png)
 
-### 6. Decision Reasoning
+</details>
 
+---
+
+### 6. Decision Reasoning
 Explore scoring breakdowns, decision drivers, technical reasoning, risks, and alternative architecture options.
 
+<details>
+<summary><b>View Screenshot</b></summary>
+<br>
+
 ![ArchPilot Decision Reasoning](docs/screenshots/decision-reasoning.png)
+
+</details>
 
 ---
 
